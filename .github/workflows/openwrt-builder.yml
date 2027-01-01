@@ -1,4 +1,4 @@
-name: H3C NX30PRO
+name: H3C Magic NX30 Pro
 
 on:
   repository_dispatch:
